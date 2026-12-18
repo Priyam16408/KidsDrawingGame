@@ -4,6 +4,7 @@ import Home from './components/Home';
 import ImageGallery from './components/ImageGallery';
 import ColoringCanvas from './components/ColoringCanvas';
 import DrawingCanvas from './components/DrawingCanvas';
+import ImportedImageCanvas from './components/ImportedImageCanvas';
 import ArtworkGallery from './components/ArtworkGallery';
 import { PALETTE_COLORS } from './data/colors';
 import './App.css';
@@ -72,6 +73,7 @@ function App() {
         {currentPage === 'gallery' && (
           <ImageGallery
             onSelectImage={handleSelectImage}
+            onImportImage={() => setCurrentPage('import')}
             onBackHome={() => setCurrentPage('home')}
           />
         )}
@@ -89,6 +91,15 @@ function App() {
 
         {currentPage === 'drawing' && (
           <DrawingCanvas
+            selectedColor={selectedColor}
+            onSelectColor={setSelectedColor}
+            onBackHome={() => setCurrentPage('home')}
+            onSaveArtwork={handleSaveArtwork}
+          />
+        )}
+
+        {currentPage === 'import' && (
+          <ImportedImageCanvas
             selectedColor={selectedColor}
             onSelectColor={setSelectedColor}
             onBackHome={() => setCurrentPage('home')}

@@ -310,6 +310,11 @@ button:disabled {
   border-color: #34d399;
 }
 
+.mode-card-import {
+  background: linear-gradient(160deg, #eff6ff 0%, #dbeafe 100%);
+  border-color: #60a5fa;
+}
+
 .mode-card-emoji {
   font-size: 4rem;
   line-height: 1;
@@ -385,6 +390,13 @@ button:disabled {
   gap: 14px;
   flex-wrap: wrap;
   margin-bottom: 16px;
+}
+
+.top-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .page-title {
@@ -625,6 +637,10 @@ button:disabled {
   gap: 10px;
 }
 
+.tool-buttons-three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
 .tool-btn {
   display: flex;
   align-items: center;
@@ -742,6 +758,57 @@ button:disabled {
 
 .cursor-eraser {
   cursor: cell;
+}
+
+.cursor-fill {
+  cursor: pointer;
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+.import-board {
+  position: relative;
+  min-height: 360px;
+}
+
+.canvas-hidden {
+  opacity: 0;
+  pointer-events: none;
+  min-height: 360px;
+}
+
+.import-empty-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px 20px;
+  background: linear-gradient(160deg, #f8fafc 0%, #eff6ff 100%);
+  z-index: 2;
+}
+
+.import-empty-icon {
+  font-size: 3.6rem;
+  margin-bottom: 10px;
+}
+
+.import-empty-overlay h3 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.import-empty-overlay p {
+  margin: 0 0 20px;
+  max-width: 420px;
+  color: var(--muted);
+  font-weight: 600;
 }
 
 /* Artwork Gallery */

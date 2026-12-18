@@ -48,6 +48,14 @@ function Header({ currentPage, onNavigate, artworkCount }) {
 
           <button
             type="button"
+            className={`nav-btn ${currentPage === 'import' ? 'active' : ''}`}
+            onClick={() => onNavigate('import')}
+          >
+            <span aria-hidden="true">📸</span> Import JPG
+          </button>
+
+          <button
+            type="button"
             className={`nav-btn ${currentPage === 'artworks' ? 'active' : ''}`}
             onClick={() => onNavigate('artworks')}
           >

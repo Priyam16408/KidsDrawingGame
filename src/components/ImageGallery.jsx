@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { IMAGE_CATEGORIES, COLORING_IMAGES } from '../data/coloringImages';
 
-function ImageGallery({ onSelectImage, onBackHome }) {
+function ImageGallery({ onSelectImage, onImportImage, onBackHome }) {
   const [selectedCategory, setSelectedCategory] = useState('All');
 
   const filteredImages =
@@ -16,9 +16,14 @@ function ImageGallery({ onSelectImage, onBackHome }) {
           <h2 className="page-title">🖍️ Choose a Picture to Colour</h2>
           <p className="page-subtitle">Tap any picture below to start colouring!</p>
         </div>
-        <button type="button" className="btn btn-outline" onClick={onBackHome}>
-          🏠 Back Home
-        </button>
+        <div className="top-bar-actions">
+          <button type="button" className="btn btn-secondary" onClick={onImportImage}>
+            📸 Import JPG
+          </button>
+          <button type="button" className="btn btn-outline" onClick={onBackHome}>
+            🏠 Back Home
+          </button>
+        </div>
       </div>
 
       <div className="category-tabs" role="tablist" aria-label="Picture categories">

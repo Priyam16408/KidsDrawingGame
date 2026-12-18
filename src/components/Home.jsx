@@ -39,6 +39,19 @@ function Home({ onNavigate, artworkCount }) {
           </p>
           <span className="mode-card-cta">Start Drawing →</span>
         </button>
+
+        <button
+          type="button"
+          className="mode-card mode-card-import"
+          onClick={() => onNavigate('import')}
+        >
+          <div className="mode-card-emoji" aria-hidden="true">📸</div>
+          <h3 className="mode-card-title">Import &amp; Paint JPG</h3>
+          <p className="mode-card-desc">
+            Upload your own JPG picture or colouring sheet, fill or brush colours onto it, and download it!
+          </p>
+          <span className="mode-card-cta">Upload &amp; Paint →</span>
+        </button>
       </section>
 
       <section className="home-gallery-strip">
